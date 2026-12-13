@@ -1,0 +1,56 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:07:33,917 [    INFO] Validating 27 files
+2026-12-13 03:07:42,662 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:42,693 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,074 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,175 [    INFO] [1/27] sub-RuOx/sub-RuOx_obj-16p7k2g_ecephys.nwb: OK
+2026-12-13 03:07:43,256 [    INFO] [2/27] sub-RuOx/sub-RuOx_obj-1tz5t9y_ecephys.nwb: OK
+2026-12-13 03:07:43,384 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,418 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,432 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,547 [    INFO] [3/27] sub-RuOx/sub-RuOx_obj-b9ezsh_ecephys.nwb: OK
+2026-12-13 03:07:43,665 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,832 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:07:43,916 [    INFO] [4/27] sub-RuOx/sub-RuOx_obj-lvds5u_ecephys.nwb: OK
+2026-12-13 03:07:43,919 [    INFO] [5/27] sub-RuOx/sub-RuOx_obj-k89anw_ecephys.nwb: OK
+2026-12-13 03:07:43,941 [    INFO] [6/27] sub-RuOx/sub-RuOx_obj-281mpl_ecephys.nwb: OK
+2026-12-13 03:07:44,114 [    INFO] [7/27] sub-RuOx/sub-RuOx_obj-xhqsd5_ecephys.nwb: OK
+2026-12-13 03:07:44,366 [    INFO] [8/27] sub-RuOx/sub-RuOx_obj-11z9vc8_ecephys.nwb: OK
+2026-12-13 03:07:44,898 [    INFO] [9/27] sub-RuOx/sub-RuOx_obj-t4d093_ecephys.nwb: OK
+2026-12-13 03:07:45,091 [    INFO] [10/27] sub-RuOx/sub-RuOx_obj-1ip2lmq_ecephys.nwb: OK
+2026-12-13 03:07:45,252 [    INFO] [11/27] sub-RuOx/sub-RuOx_obj-gan4pb_ecephys.nwb: OK
+2026-12-13 03:07:45,802 [    INFO] [12/27] sub-RuOx/sub-RuOx_obj-3pfoo4_ecephys.nwb: OK
+2026-12-13 03:07:45,826 [    INFO] [13/27] sub-RuOx/sub-RuOx_obj-1an2112_ecephys.nwb: OK
+2026-12-13 03:07:46,037 [    INFO] [14/27] sub-RuOx/sub-RuOx_obj-57wh23_ecephys.nwb: OK
+2026-12-13 03:07:46,155 [    INFO] [15/27] sub-AIROF/sub-AIROF_obj-578a6_ecephys.nwb: OK
+2026-12-13 03:07:46,223 [    INFO] [16/27] sub-AIROF/sub-AIROF_obj-u7ou1v_ecephys.nwb: OK
+2026-12-13 03:07:46,581 [    INFO] [17/27] sub-AIROF/sub-AIROF_obj-7z0i2i_ecephys.nwb: OK
+2026-12-13 03:07:46,839 [    INFO] [18/27] sub-AIROF/sub-AIROF_obj-1yoevrs_ecephys.nwb: OK
+2026-12-13 03:07:46,926 [    INFO] [19/27] sub-AIROF/sub-AIROF_obj-122qg8l_ecephys.nwb: OK
+2026-12-13 03:07:47,589 [    INFO] [20/27] sub-AIROF/sub-AIROF_obj-o40thn_ecephys.nwb: OK
+2026-12-13 03:07:47,715 [    INFO] [21/27] sub-AIROF/sub-AIROF_obj-lr1nqg_ecephys.nwb: OK
+2026-12-13 03:07:47,791 [    INFO] [22/27] sub-SIROF/sub-SIROF_obj-1q7tsgd_ecephys.nwb: OK
+2026-12-13 03:07:47,934 [    INFO] [23/27] sub-SIROF/sub-SIROF_obj-81qh22_ecephys.nwb: OK
+2026-12-13 03:07:48,097 [    INFO] [24/27] sub-SIROF/sub-SIROF_obj-lprsag_ecephys.nwb: OK
+2026-12-13 03:07:48,098 [    INFO] [25/27] sub-SIROF/sub-SIROF_obj-mwwvxg_ecephys.nwb: OK
+2026-12-13 03:07:48,413 [    INFO] [26/27] sub-SIROF/sub-SIROF_obj-11y4w1z_ecephys.nwb: OK
+2026-12-13 03:07:48,536 [    INFO] [27/27] sub-SIROF/sub-SIROF_obj-18mw32i_ecephys.nwb: OK
+2026-12-13 03:07:49,815 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 27
+By severity:
+  INFO: 27
+By validator:
+  dandi: 27
+By standard:
+  DANDI-LAYOUT: 27
+2026-12-13 03:07:49,815 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.07.32Z-3870.log
+2026-12-13 03:07:50,451 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.07.50Z-11492.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
